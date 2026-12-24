@@ -12,3 +12,8 @@ CampPulse AI: a health camp platform with bilingual voice registration, QR check
 
 - **View Slides Directly on GitHub:** [Project-PPT/](./Project-PPT/)
 - **Open Full PDF Presentation (21 Slides):** [CampPulse_AI_Presentation.pdf](./Project-PPT/CampPulse_AI_Presentation.pdf)
+
+## Research Paper
+
+- **Read Directly on GitHub:** [Research-Paper/](./Research-Paper/)
+- **Open Full IEEE PDF Paper (9 Pages):** [CampPulse_AI_Research_Paper.pdf](./Research-Paper/CampPulse_AI_Research_Paper.pdf)
